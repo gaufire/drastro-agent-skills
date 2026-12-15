@@ -44,7 +44,7 @@ Over HTTP the answer is `{"success": true, "data": {...}}`. Over MCP the same ob
 1. Check `inputs.place` first. If the matched place is not where they were born, say so and ask again.
 2. Give the values they asked for, using the numbers returned. State the method in one line (sidereal zodiac, Lahiri ayanamsa, whole-sign houses) so the result can be compared with other software.
 3. Pass on anything in `limits.notes` that applies, especially when no birth time was given: the Lagna, houses and Navamsha are then left out on purpose.
-4. Offer the `openUrl` link as a way to see the full chart. The link holds the birth details and works for 7 days, so the person should share it only with people they would share those details with. Nothing is saved unless they choose to save it there.
+4. Offer the `openUrl` link as a way to see the full chart. The link holds the birth details and works for 7 days, so the person should share it only with people they would share those details with. Nothing is saved unless they choose to save it there. Show it as a link with short text such as "Open this in DrAstro", not as a bare address, and keep the address exactly as returned, including everything after the `#`.
 
 ## Limits
 

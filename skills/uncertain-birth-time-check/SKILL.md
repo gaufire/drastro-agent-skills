@@ -45,7 +45,7 @@ For a range longer than two hours the Navamsha Lagna is reported as a count of c
 1. Start with what is certain: "Whatever time you were born in that range, these are the same."
 2. Then the changes, each with its time: "If you were born before 04:10 your Lagna is Gemini, from 04:10 it is Cancer."
 3. Say which single question would settle it, for example "were you born before or after 04:10?"
-4. Give the `openUrl` link so they can move through the times themselves. It holds the birth details and works for 7 days.
+4. Give the `openUrl` link so they can move through the times themselves. It holds the birth details and works for 7 days. Show it as a link with short text such as "Open this in DrAstro", not as a bare address, and keep the address exactly as returned, including everything after the `#`.
 
 ## Do not
 

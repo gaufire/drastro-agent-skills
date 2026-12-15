@@ -40,7 +40,7 @@ Fields: `date` (YYYY-MM-DD), `time` (24-hour HH:MM, optional), `place`, or `lati
 2. Explain the difference with their own numbers: the gap on their birth date, and whether their planet falls in the part of the sign that moves.
 3. Say plainly that neither sign is a mistake. They are two reference frames for one position. Which to use depends on the tradition being followed.
 4. If they did not give a time, say what cannot be settled without it.
-5. Offer the `openUrl` link to see the full Vedic chart. It holds the birth details and works for 7 days.
+5. Offer the `openUrl` link to see the full Vedic chart. It holds the birth details and works for 7 days. Show it as a link with short text such as "Open this in DrAstro", not as a bare address, and keep the address exactly as returned, including everything after the `#`.
 
 ## Limits
 

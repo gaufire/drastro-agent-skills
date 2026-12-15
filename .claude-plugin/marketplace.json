@@ -1,0 +1,21 @@
+{
+  "name": "drastro",
+  "owner": {
+    "name": "DrAstro",
+    "url": "https://drastro.ai"
+  },
+  "metadata": {
+    "description": "Vedic astrology calculations from DrAstro."
+  },
+  "plugins": [
+    {
+      "name": "drastro",
+      "source": "./",
+      "description": "Calculate a Vedic birth chart, check what an uncertain birth time changes, and compare Vedic and Western signs. Free, no sign-in, calculated with Swiss Ephemeris.",
+      "version": "1.0.0",
+      "homepage": "https://drastro.ai/developers/mcp",
+      "license": "MIT",
+      "category": "lifestyle"
+    }
+  ]
+}

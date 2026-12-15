@@ -1,0 +1,27 @@
+{
+  "name": "drastro",
+  "version": "1.0.0",
+  "description": "Calculate a Vedic birth chart, check what an uncertain birth time changes, and compare Vedic and Western signs. Free, no sign-in, calculated with Swiss Ephemeris.",
+  "author": {
+    "name": "DrAstro",
+    "url": "https://drastro.ai"
+  },
+  "homepage": "https://drastro.ai/developers/mcp",
+  "repository": "https://github.com/gaufire/drastro-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "astrology",
+    "vedic-astrology",
+    "jyotish",
+    "kundali",
+    "birth-chart",
+    "birth-time",
+    "nakshatra",
+    "dasha",
+    "mcp"
+  ],
+  "displayName": "DrAstro Vedic Astrology Calculator",
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

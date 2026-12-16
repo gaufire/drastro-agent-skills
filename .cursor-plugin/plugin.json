@@ -1,7 +1,7 @@
 {
   "name": "drastro",
-  "version": "1.0.0",
-  "description": "Calculate a Vedic birth chart, check what an uncertain birth time changes, and compare Vedic and Western signs. Free, no sign-in, calculated with Swiss Ephemeris.",
+  "version": "1.1.0",
+  "description": "Calculate a Vedic birth chart, check what an uncertain birth time changes, compare Vedic and Western signs, and read local Panchang, Rahu Kaal and Muhurta windows. Free, no sign-in, calculated with Swiss Ephemeris.",
   "author": {
     "name": "DrAstro",
     "url": "https://drastro.ai"

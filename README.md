@@ -9,6 +9,7 @@ Each skill tells an assistant when to calculate, how to call the free DrAstro ca
 | [`vedic-birth-chart-calculation`](skills/vedic-birth-chart-calculation/SKILL.md) | "What is my Lagna?", "Which nakshatra was I born in?", "Which dasha am I running?" |
 | [`uncertain-birth-time-check`](skills/uncertain-birth-time-check/SKILL.md) | "I was born around 4 am, does the exact time matter?", "I do not know my birth time" |
 | [`vedic-vs-western-sign`](skills/vedic-vs-western-sign/SKILL.md) | "Why is my Vedic sign different from my Western sign?" |
+| [`day-timings-panchang-muhurta`](skills/day-timings-panchang-muhurta/SKILL.md) | "Does 12:30 to 12:50 overlap Rahu Kaal in Mumbai?", "What is today's Panchang and Choghadiya?" |
 | [`drastro-birth-chart`](skills/drastro-birth-chart/SKILL.md) | Saved charts, chart stories and chat in a DrAstro account. Needs the [account connector](https://drastro.ai/developers/mcp). |
 
 ## What the calculator returns

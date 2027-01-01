@@ -13,11 +13,7 @@ Start with the **free, no-sign-in calculator** (`/mcp/calc`). Connect the **acco
 
 ## Quick install
 
-See [INSTALL.md](INSTALL.md) for concise copy-paste setup across Cursor, Claude Code, Codex, Grok Build, VS Code, Factory, Claude.ai, ChatGPT, and REST, or run:
-
-```bash
-python3 scripts/mcp_config.py --host cursor --server calc
-```
+See [INSTALL.md](INSTALL.md) for concise copy-paste setup across Cursor, Claude Code, Codex, Grok Build, VS Code, Factory, Claude.ai, ChatGPT, and REST.
 
 **Claude Code**
 
@@ -63,14 +59,7 @@ curl -s https://api.drastro.ai/api/v1/public/astro/birth-time-window \
   -d '{"date":"1994-08-17","earliestTime":"03:00","latestTime":"05:00","place":"Mumbai, Maharashtra, India"}'
 ```
 
-## Validation & Privacy
-
-Run the built-in offline or live check:
-
-```bash
-python3 scripts/validate.py
-python3 scripts/validate.py --live
-```
+## Privacy & Responsible Limits
 
 - **No storage on `/mcp/calc`:** no chart is saved and birth dates/times are not stored. Place names use OpenStreetMap with 30-day coordinate caching unlinked to any person (send `latitude`, `longitude`, and `timezone` to skip lookup).
 - **Responsible limits:** calculated values only, kept separate from interpretation. Astrology is for reflection, not medical, legal, or financial advice, and not guaranteed predictions.

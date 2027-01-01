@@ -75,14 +75,6 @@ Add to `.vscode/mcp.json`:
 1. Open **Settings -> Connectors** (or Custom Connectors).
 2. Add remote MCP server URL `https://api.drastro.ai/mcp/calc` (no sign-in required) or `https://api.drastro.ai/mcp` (browser OAuth sign-in; renews automatically while in use, expires after 30 idle days or 1 year).
 
-## Config generator & live verification
-
-```bash
-python3 scripts/mcp_config.py --host cursor --server calc
-python3 scripts/mcp_config.py --host cursor --server account
-python3 scripts/validate.py --live
-```
-
 ## First prompts to verify
 
 - **Calculator (`/mcp/calc`):** `"I was born on 3 February 1990 at 4:00 am in New Delhi. What is my Vedic rising sign, Moon sign, nakshatra, and current Vimshottari dasha?"`

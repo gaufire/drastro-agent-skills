@@ -10,7 +10,7 @@
       "source": "./",
       "displayName": "DrAstro Vedic Astrology Calculator",
       "description": "Free Swiss Ephemeris Vedic birth charts, uncertain birth time windows, sidereal vs tropical comparisons, and local Panchang, Rahu Kaal, Choghadiya and Muhurta timings. No sign-in.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "homepage": "https://drastro.ai/developers/mcp",
       "logo": "assets/logo-plate.png",
       "license": "MIT"

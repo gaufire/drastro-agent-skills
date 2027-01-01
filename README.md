@@ -1,19 +1,16 @@
-# DrAstro MCP & Agent Skills (`v1.2.0`)
+# DrAstro Vedic Astrology Calculator (`v1.2.1`)
 
-Deterministic Swiss Ephemeris Vedic astrology calculations and local day timings your AI assistant can call directly on the first turn, with the working shown.
+Deterministic Swiss Ephemeris Vedic astrology calculations and local day timings your AI assistant can call directly on the first turn, with the working shown. Free, read-only, no sign-in, and nothing is saved.
 
-## Choose an endpoint
+## Declared MCP server
 
-Start with the **free, no-sign-in calculator** (`/mcp/calc`). Connect the **account server** (`/mcp`) only when you want saved birth profiles, personal chart stories, or DrAstro AI astrologer chat.
+This plugin bundles a single remote MCP server declared in `.mcp.json` / `mcp.json`:
 
-| Server | URL | Auth | Tools | Best for |
-| --- | --- | --- | --- | --- |
-| **Free Calculator** *(default)* | `https://api.drastro.ai/mcp/calc` | None (read-only, nothing saved) | **6 tools** + 2 interactive `ui://` chart widgets | Instant Vedic birth charts, uncertain birth time windows, sidereal vs tropical comparisons, local Panchang, Rahu Kaal, Choghadiya, and Muhurta |
-| **Account Connector** | `https://api.drastro.ai/mcp` (`?auth=required` for Cursor/Factory) | OAuth 2.1 + PKCE `S256` (DCR, CIMD, loopback, editor callbacks) | **9 tools** | Saved janampatris, personalized chart stories, AI astrologer chat (5 free chats per chart, flat Chart Pass ₹499 for 90 days) |
+| Server | URL | Auth | Tools |
+| --- | --- | --- | --- |
+| **drastro-calc** | `https://api.drastro.ai/mcp/calc` | None (read-only, nothing saved) | **6 tools** + 2 interactive `ui://` chart widgets |
 
-## Quick install
-
-See [INSTALL.md](INSTALL.md) for concise copy-paste setup across Cursor, Claude Code, Codex, Grok Build, VS Code, Factory, Claude.ai, ChatGPT, and REST.
+## Install
 
 **Claude Code**
 
@@ -22,23 +19,19 @@ See [INSTALL.md](INSTALL.md) for concise copy-paste setup across Cursor, Claude 
 /plugin install drastro@drastro
 ```
 
-**Cursor / VS Code / Any MCP client**
-
-```json
-{ "mcpServers": { "drastro-calc": { "url": "https://api.drastro.ai/mcp/calc" } } }
-```
+See [INSTALL.md](INSTALL.md) for Cursor, Codex, VS Code, Factory, and Claude.ai setup for this plugin.
 
 ## Skills included
 
-| Skill | Endpoint | Use it when someone asks |
-| --- | --- | --- |
-| [`vedic-birth-chart-calculation`](skills/vedic-birth-chart-calculation/SKILL.md) | `/mcp/calc` | "What is my Lagna?", "Which nakshatra was I born in?", "Which Vimshottari dasha am I running?" |
-| [`uncertain-birth-time-check`](skills/uncertain-birth-time-check/SKILL.md) | `/mcp/calc` | "I was born around 4 am, does the exact time matter?", "I do not know my birth time" |
-| [`vedic-vs-western-sign`](skills/vedic-vs-western-sign/SKILL.md) | `/mcp/calc` | "Why is my Vedic sign different from my Western sign?" |
-| [`day-timings-panchang-muhurta`](skills/day-timings-panchang-muhurta/SKILL.md) | `/mcp/calc` | "Does 12:30 to 12:50 overlap Rahu Kaal in Mumbai?", "What is today's Panchang and Choghadiya?" |
-| [`drastro-birth-chart`](skills/drastro-birth-chart/SKILL.md) | `/mcp` | Saved charts, chart stories, and AI astrologer chat in a connected DrAstro account |
+| Skill | Use it when someone asks |
+| --- | --- |
+| [`vedic-birth-chart-calculation`](skills/vedic-birth-chart-calculation/SKILL.md) | "What is my Lagna?", "Which nakshatra was I born in?", "Which Vimshottari dasha am I running?" |
+| [`uncertain-birth-time-check`](skills/uncertain-birth-time-check/SKILL.md) | "I was born around 4 am, does the exact time matter?", "I do not know my birth time" |
+| [`vedic-vs-western-sign`](skills/vedic-vs-western-sign/SKILL.md) | "Why is my Vedic sign different from my Western sign?" |
+| [`day-timings-panchang-muhurta`](skills/day-timings-panchang-muhurta/SKILL.md) | "Does 12:30 to 12:50 overlap Rahu Kaal in Mumbai?", "What is today's Panchang and Choghadiya?" |
+| [`drastro-birth-chart`](skills/drastro-birth-chart/SKILL.md) | End-to-end birth-chart workflow with method disclosure, limits, and `openUrl` link |
 
-## Free calculator tools (`/mcp/calc`)
+## Free calculator tools (`drastro-calc`)
 
 All six tools are read-only, require no sign-in, and return the same 5-part envelope (`result`, `method`, `inputs`, `limits`, `openUrl`):
 
@@ -61,16 +54,15 @@ curl -s https://api.drastro.ai/api/v1/public/astro/birth-time-window \
 
 ## Privacy & Responsible Limits
 
-- **No storage on `/mcp/calc`:** no chart is saved and birth dates/times are not stored. Place names use OpenStreetMap with 30-day coordinate caching unlinked to any person (send `latitude`, `longitude`, and `timezone` to skip lookup).
+- **No storage on `drastro-calc`:** no chart is saved and birth dates/times are not stored. Place names use OpenStreetMap with 30-day coordinate caching unlinked to any person (send `latitude`, `longitude`, and `timezone` to skip lookup).
 - **Responsible limits:** calculated values only, kept separate from interpretation. Astrology is for reflection, not medical, legal, or financial advice, and not guaranteed predictions.
 
 ## Links
 
-- Public guide: https://drastro.ai/developers/mcp
-- Markdown reference: https://drastro.ai/mcp.md
-- Agent auth guide: https://drastro.ai/auth.md
-- Skills index: https://drastro.ai/.well-known/agent-skills/index.json
+- Public docs: https://drastro.ai/developers/mcp
 - Calculation methodology: https://drastro.ai/methodology
+- Privacy policy: https://drastro.ai/privacy
+- Terms of service: https://drastro.ai/terms
 - Try the birth time check in a browser: https://drastro.ai/tools/birth-time-window
 
 MIT licensed. The DrAstro name and logo belong to DrAstro.

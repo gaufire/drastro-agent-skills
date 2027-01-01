@@ -12,7 +12,7 @@
       "name": "drastro",
       "source": "./",
       "description": "Calculate a Vedic birth chart, check what an uncertain birth time changes, compare Vedic and Western signs, and read local Panchang, Rahu Kaal and Muhurta windows. Free, no sign-in, Swiss Ephemeris.",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "homepage": "https://drastro.ai/developers/mcp",
       "license": "MIT",
       "category": "lifestyle"

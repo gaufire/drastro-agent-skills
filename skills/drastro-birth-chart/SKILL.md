@@ -1,22 +1,23 @@
 ---
 name: drastro-birth-chart
-description: Access a connected user's DrAstro account over OAuth to list saved janampatris, save a new chart, read personalized chart stories, or chat with DrAstro AI astrologer personas. Not for anonymous one-off calculations (use vedic-birth-chart-calculation, uncertain-birth-time-check, or day-timings-panchang-muhurta instead).
-compatibility: Requires a remote Streamable HTTP MCP client connected to https://api.drastro.ai/mcp with DrAstro OAuth 2.1 consent.
+description: Run a complete DrAstro Vedic birth-chart workflow using the plugin's free, no-sign-in calculator (drastro-calc). Guides the assistant to collect missing birth details without guessing, pick between calculate_vedic_chart, check_birth_time_window, and compare_sidereal_tropical, disclose method and limits, and share the 7-day openUrl link.
+compatibility: Uses the declared drastro-calc remote Streamable HTTP MCP server (no sign-in required).
 license: MIT
 ---
 
-# DrAstro account workflows
+# DrAstro birth-chart workflow
 
-For anonymous, no-sign-in birth chart or Panchang calculations, use `vedic-birth-chart-calculation`, `uncertain-birth-time-check`, `vedic-vs-western-sign`, or `day-timings-panchang-muhurta` on `/mcp/calc` instead.
+Tools (calc): `calculate_vedic_chart`, `check_birth_time_window`, `compare_sidereal_tropical`
 
-See the [connection guide](https://drastro.ai/developers/mcp) and [current tool scopes and examples](https://drastro.ai/mcp.md). On an authorized account, call read-only lookup tools (`list_janampatris`, `get_chart`, `list_astrologers`, `list_conversations`, `get_conversation`) directly on the first turn without asking for extra confirmation. Require explicit user confirmation before saving a new chart or sending chat messages.
+Use this workflow whenever a user wants a structured Vedic birth-chart reading grounded in Swiss Ephemeris calculations rather than memory.
 
-Tools (account): `list_janampatris`, `add_janampatri`, `get_chart`, `get_chart_story`, `list_astrologers`, `start_astrologer_chat`, `list_conversations`, `get_conversation`, `chat_with_astrologer`
+- **Collect missing details first.** Ask for birth date and birthplace (with region and country). Never invent a birth time, place, or timezone. Do not ask for or send a person's name.
+- **Pick the right tool directly on the first turn once inputs are present:**
+  - Known birth time: call `calculate_vedic_chart` (opens `ui://drastro/vedic-chart.html` in MCP Apps hosts).
+  - Unknown or approximate birth time: call `check_birth_time_window` (opens `ui://drastro/birth-time-window.html` with a time slider). Never guess or rectify a birth time.
+  - Comparing Vedic and Western signs: call `compare_sidereal_tropical`.
+- **Report cleanly.** Confirm `inputs.place` and timezone first, state the method in one line (sidereal zodiac, Lahiri ayanamsa, whole-sign houses), pass on relevant `limits.notes`, and keep calculated facts strictly separate from interpretation.
+- **Link back cleanly.** Offer the returned `openUrl` with short text such as "Open this in DrAstro" and keep the URL unchanged including everything after `#`. Nothing is saved unless the user chooses to open and save it on drastro.ai.
+- **Responsible limits.** Astrology is for reflection, not medical, legal, or financial advice, and not guaranteed predictions.
 
-- **Look up a saved chart.** Use `list_janampatris`, then `get_chart` with the chosen `chartId`. Ask the user to choose when several results fit. If the list is empty, explain how to create a chart and wait for a request to save one.
-- **Create a chart.** Get explicit consent to save birth details. Resolve ambiguous birthplaces and verify date, local time, coordinates and IANA timezone. If the user confirms the time is unknown, disclose the noon placeholder and its limitations before using `timeConfidence: "unknown"`. Avoid changing the primary chart unless explicitly requested.
-- **Read a story.** Use `get_chart_story` for the chosen chart. A missing reading may be generated and cached. Use returned placements and interpretations as source data.
-- **Chat.** Resolve the chart and persona before starting a conversation. Resume an existing conversation when the user asks to continue it. Starting a conversation saves it, and sending messages uses the account's existing allowance (5 free chats per chart) or flat Chart Pass (₹499 for 90 days). Identify the response as AI-generated.
-- **Recover.** If authorization fails, direct the user to `https://drastro.ai/developers/mcp`. Connections renew automatically while in use (30 idle days, up to 1 year). For an uncertain write, check saved charts or messages before trying again and reuse the same request UUID only for the exact operation within 24 hours.
-
-For public horoscope or Panchang information, start with the [public content index](https://drastro.ai/llms.txt). Keep birth details, account tokens and conversation text out of project files. Astrology is for reflection, not medical, legal or financial advice.
+Reference: [calculation methodology](https://drastro.ai/methodology), [privacy policy](https://drastro.ai/privacy).

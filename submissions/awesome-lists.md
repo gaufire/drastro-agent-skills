@@ -14,5 +14,5 @@ Preserve the exact Glama badge format required by the repository bot:
 
 ## 3. Official MCP Registry (`registry.modelcontextprotocol.io`)
 Both manifests live on `drastro.ai` and cascade automatically to GitHub MCP Registry / VS Code Gallery, Glama, and PulseMCP:
-- `https://drastro.ai/server-calc.json` (`ai.drastro/astrology-calc`, `1.2.0`)
+- `https://drastro.ai/server-calc.json` (`ai.drastro/astrology-calc`, `1.2.1` plugin / `1.2.0` server)
 - `https://drastro.ai/server.json` (`ai.drastro/astrology`, `1.2.0`)

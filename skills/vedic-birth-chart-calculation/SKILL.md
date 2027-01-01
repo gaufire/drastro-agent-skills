@@ -1,13 +1,17 @@
 ---
 name: vedic-birth-chart-calculation
-description: Calculate a Vedic (sidereal) birth chart from a birth date, time and place. Use when someone asks for their kundali, janam kundali, janampatri, Lagna or rising sign, Moon sign (rashi), nakshatra, planet positions by sign and house, Navamsha signs or current Vimshottari dasha. Returns calculated values from Swiss Ephemeris through DrAstro's free endpoint. No account or API key.
+description: Calculate a one-off Vedic (sidereal) birth chart from a known birth date, local time, and birthplace without an account. Use when someone asks for their kundali, janam kundali, janampatri, Lagna, Moon sign (rashi), nakshatra, planets by sign and house, Navamsha, or current Vimshottari dasha. Not for uncertain birth times (use uncertain-birth-time-check) or saved DrAstro account charts (use drastro-birth-chart).
 compatibility: Needs either a remote Streamable HTTP MCP client or the ability to send an HTTPS POST request.
 license: MIT
 ---
 
 # Vedic birth chart calculation
 
-Chart positions must be calculated, not recalled. A language model that estimates a Lagna or a nakshatra from memory is often wrong, because the Lagna changes sign about every two hours and depends on the exact place. Use the calculation below and report what it returns.
+If the birth time is uncertain or unknown, switch to `uncertain-birth-time-check`. If the user asks about saved charts or AI chat inside their DrAstro account, switch to `drastro-birth-chart`.
+
+Chart positions must be calculated, not recalled. A language model that estimates a Lagna or a nakshatra from memory is often wrong, because the Lagna changes sign about every two hours and depends on the exact place. Run this read-only calculation directly on the first turn once date and place are provided.
+
+Tools (calc): `calculate_vedic_chart`
 
 ## Before you call
 
@@ -19,7 +23,7 @@ Ask for anything missing. Do not guess.
 
 ## Call
 
-With MCP, connect to `https://api.drastro.ai/mcp/calc` (Streamable HTTP, no sign-in) and call `calculate_vedic_chart`.
+With MCP, connect to `https://api.drastro.ai/mcp/calc` (Streamable HTTP, no sign-in) and call `calculate_vedic_chart`. In hosts that support MCP Apps, it also opens the interactive `ui://drastro/vedic-chart.html` chart and Dasha card.
 
 Without MCP, send a POST request:
 

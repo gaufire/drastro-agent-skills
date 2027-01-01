@@ -1,13 +1,15 @@
 ---
 name: day-timings-panchang-muhurta
-description: Calculate local Vedic day timings (Panchang, sunrise, sunset, Rahu Kaal, Brahma Muhurta, Abhijit Muhurta, Choghadiya and Muhurta windows) or check whether a specific clock time overlaps a caution window. Use when someone asks for today's or a future date's Panchang, Rahu Kaal, Choghadiya, or auspicious timing windows in a city. Calculated with Swiss Ephemeris through DrAstro's free endpoint. No account or API key.
+description: Calculate local Vedic day timings (Panchang, sunrise, sunset, Rahu Kaal, Brahma Muhurta, Abhijit Muhurta, Choghadiya and Muhurta windows) or check whether a specific clock time overlaps a caution window. Use when someone asks for today's or a future date's Panchang, Rahu Kaal, Choghadiya, or auspicious timing windows in a city. Free, no account or API key.
 compatibility: Needs either a remote Streamable HTTP MCP client or the ability to send an HTTPS POST request.
 license: MIT
 ---
 
 # Local Vedic day timings (Panchang, Rahu Kaal, Choghadiya, Muhurta)
 
-Sunrise, sunset, Rahu Kaal and Choghadiya vary by several minutes between cities and seasons. Do not estimate them from a table for another city or from memory. Call the calculator below for the exact city and date.
+Sunrise, sunset, Rahu Kaal and Choghadiya vary by several minutes between cities and seasons. Do not estimate them from a table for another city or from memory. Call the calculator directly on the first turn once date and city are known.
+
+Tools (calc): `get_day_timings`, `check_time_against_day_windows`, `find_muhurta_windows`
 
 ## Before you call
 

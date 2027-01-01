@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "drastro-calc": {
+      "type": "http",
+      "url": "https://api.drastro.ai/mcp/calc"
+    }
+  }
+}

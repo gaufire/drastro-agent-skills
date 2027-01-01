@@ -1,15 +1,19 @@
 ---
 name: vedic-vs-western-sign
-description: Explain why someone's Vedic sign differs from their Western sign, using positions calculated for their birth in both zodiacs. Use when someone asks "why am I a Leo in Western astrology but a Cancer in Vedic", "is my sign wrong", "sidereal vs tropical", or wants their Sun, Moon and rising sign in both systems. Calculated through DrAstro's free endpoint. No account or API key.
+description: Compare someone's Vedic (sidereal, Lahiri) and Western (tropical) signs for one birth moment with exact degrees and the ayanamsa gap. Use when someone asks "why am I Leo in Western astrology but Cancer in Vedic", "is my sign wrong", "sidereal vs tropical", or wants Sun, Moon and rising signs in both zodiacs. Free, no account or API key.
 compatibility: Needs either a remote Streamable HTTP MCP client or the ability to send an HTTPS POST request.
 license: MIT
 ---
 
 # Vedic sign versus Western sign
 
+For a full Vedic chart with houses, Navamsha, and Vimshottari dasha, use `vedic-birth-chart-calculation`.
+
 Both systems place the planets at the same points in the sky. They differ in where the zodiac starts. Western astrology uses the tropical zodiac, tied to the March equinox. Vedic astrology uses the sidereal zodiac, tied to the stars. The gap between the two starting points is the ayanamsa, about 24 degrees for births in recent decades. A planet in the first 24 degrees or so of a tropical sign is therefore in the previous sign in the sidereal zodiac, and a planet in the last few degrees keeps the same sign.
 
-Whether a given person's sign moves depends on the exact degree, so calculate it.
+Whether a given person's sign moves depends on the exact degree, so calculate it directly on the first turn once birth date and place are provided.
+
+Tools (calc): `compare_sidereal_tropical`
 
 ## Call
 

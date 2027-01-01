@@ -1,13 +1,17 @@
 ---
 name: uncertain-birth-time-check
-description: Work out what an uncertain birth time changes in a Vedic chart. Use when someone says they were born "around 4 am", "between 3 and 5", "sometime in the morning", that the certificate time may be rounded, or that they do not know their birth time at all. Reports which chart facts are the same for every minute in the range and the clock time at which each of the others changes. Calculated through DrAstro's free endpoint. No account or API key.
+description: Work out what an uncertain or unknown birth time changes in a Vedic chart without guessing a birth time. Use when someone says they were born "around 4 am", "between 3 and 5", "sometime in the morning", that a certificate time may be rounded, or that they have no birth time. Not for an exact known birth time (use vedic-birth-chart-calculation). Free, no account or API key.
 compatibility: Needs either a remote Streamable HTTP MCP client or the ability to send an HTTPS POST request.
 license: MIT
 ---
 
 # Uncertain birth time check
 
-When a birth time is uncertain, the useful answer is not a guess at the real time. It is a list of what stays the same whatever the time was, and the exact minute at which each other fact changes. The person can then check that one minute against a family memory or a record.
+If the person has a confirmed, exact birth time, use `vedic-birth-chart-calculation` instead.
+
+When a birth time is uncertain, the useful answer is not a guess at the real time. It is a list of what stays the same whatever the time was, and the exact minute at which each other fact changes. Run this read-only check directly on the first turn once date, place, and range are clear.
+
+Tools (calc): `check_birth_time_window`
 
 ## Before you call
 
@@ -16,7 +20,7 @@ When a birth time is uncertain, the useful answer is not a guess at the real tim
 
 ## Call
 
-With MCP, connect to `https://api.drastro.ai/mcp/calc` (Streamable HTTP, no sign-in) and call `check_birth_time_window`.
+With MCP, connect to `https://api.drastro.ai/mcp/calc` (Streamable HTTP, no sign-in) and call `check_birth_time_window`. In hosts that support MCP Apps, it also opens the interactive `ui://drastro/birth-time-window.html` chart wheel with a time slider.
 
 Without MCP:
 
